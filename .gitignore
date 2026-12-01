@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.nbc
+*.nbi
+*.egg-info/
+/reconstruction/data/
+/reconstruction/results/
+/revision_support/build/
+/revision_support/validation/
